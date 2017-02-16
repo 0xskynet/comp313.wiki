@@ -1,6 +1,6 @@
-# # Welcome to the comp313 wiki!
+# Welcome to the comp313 wiki!
 
-## ## Team 6
+## Team 6
 
 Bhaveshkumar Gangani (300862062)
 
@@ -32,6 +32,6 @@ Improved Chatting
 
 
 
-## ## Project Overview
+## Project Overview
 
 https://docs.google.com/document/d/1vtbXa_H2iQgMfFcmprRQuUhbS47bYvTc-derTYLO8G0/edit#heading=h.g5nsn6k6axva
