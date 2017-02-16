@@ -14,7 +14,7 @@ Jaspreet Minhas
 
 
 
-## ## New Features to be added: 
+## New Features to be added: 
 
 Screen sharing 
 
