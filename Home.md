@@ -10,7 +10,7 @@ Deep Marvania(300875323)
 
 Aamir Nawab (300874692)
 
-Jaspreet Minhas 
+Jaspreet Kaur Minhas (300859716)
 
 
 
