@@ -36,5 +36,5 @@ Improved Chatting
 
 https://docs.google.com/document/d/1vtbXa_H2iQgMfFcmprRQuUhbS47bYvTc-derTYLO8G0/edit#heading=h.g5nsn6k6axva
 
-## User Stories
+## User Stories for Release 1.0
 https://docs.google.com/document/d/1GR4IbJqY7d6kYwHno2BMii1LmHZ9ozYVbCxPkxaL3Vo/edit
